@@ -1,19 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <defs>
-    <radialGradient id="bg" cx="50%" cy="8%" r="105%">
-      <stop offset="0" stop-color="#33271a"/>
-      <stop offset=".5" stop-color="#171513"/>
-      <stop offset="1" stop-color="#0e0e0f"/>
+    <radialGradient id="bg" cx="70%" cy="12%" r="110%">
+      <stop offset="0" stop-color="#22324a"/>
+      <stop offset=".55" stop-color="#121b2a"/>
+      <stop offset="1" stop-color="#0c121c"/>
     </radialGradient>
-    <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffc466"/>
-      <stop offset="1" stop-color="#ff9410"/>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8c27a"/>
+      <stop offset="1" stop-color="#e08f2f"/>
     </linearGradient>
   </defs>
   <rect width="512" height="512" fill="url(#bg)"/>
-  <circle cx="256" cy="256" r="176" fill="none" stroke="#f6f5f2" stroke-opacity=".16" stroke-width="12"/>
-  <path d="M256 74l36 146 146 36-146 36-36 146-36-146-146-36 146-36z" fill="#f6f5f2" fill-opacity=".24"/>
-  <path d="M256 256l36 36-36 146-36-146z" fill="#f6f5f2" fill-opacity=".5"/>
-  <path d="M256 74l36 146-36 36-36-36z" fill="url(#amber)"/>
-  <circle cx="256" cy="256" r="14" fill="#0e0e0f"/>
+  <circle cx="256" cy="256" r="182" fill="none" stroke="#ede7da" stroke-opacity=".12" stroke-width="3"/>
+  <circle cx="256" cy="256" r="150" fill="none" stroke="#ede7da" stroke-opacity=".08" stroke-width="3"/>
+  <path d="M256 74l32 150 150 32-150 32-32 150-32-150-150-32 150-32z" fill="#ede7da" fill-opacity=".2"/>
+  <path d="M256 256l32 32-32 150-32-150z" fill="#ede7da" fill-opacity=".55"/>
+  <path d="M256 74l32 150-32 32-32-32z" fill="url(#brass)"/>
+  <circle cx="256" cy="256" r="12" fill="#0c121c" stroke="#f0a44a" stroke-width="4"/>
 </svg>
