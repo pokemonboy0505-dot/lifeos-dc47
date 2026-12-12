@@ -1,14 +1,14 @@
 {
-  "name": "LifeOS",
-  "short_name": "LifeOS",
+  "name": "Northwise",
+  "short_name": "Northwise",
   "description": "Your entire life, one intelligent system: planner, goals, finance, StudyMate and digital wellbeing.",
   "id": "./",
   "start_url": "./#/home",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#0a0c0f",
-  "theme_color": "#0a0c0f",
+  "background_color": "#0e0e0f",
+  "theme_color": "#0e0e0f",
   "categories": ["productivity", "education", "finance", "lifestyle"],
   "icons": [
     { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },

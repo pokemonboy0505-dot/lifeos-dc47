@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LifeOS — Delete your account</title>
+  <title>Northwise — Delete your account</title>
   <link rel="stylesheet" href="legal.css" />
 </head>
 <body>
-  <h1>Delete your LifeOS account</h1>
+  <h1>Delete your Northwise account</h1>
 
-  <p>Deleting your LifeOS account permanently removes, immediately: your account (email and password
+  <p>Deleting your Northwise account permanently removes, immediately: your account (email and password
   proof), the encrypted copy of your data on the sync service, your synced photos, and every device's
   sign-in. This cannot be undone.</p>
 
   <h2>In the app (instant)</h2>
   <ol>
-    <li>Open LifeOS and go to <b>Settings</b>.</li>
-    <li>In the <b>LifeOS account</b> card at the top, choose <b>Delete account</b>.</li>
+    <li>Open Northwise and go to <b>Settings</b>.</li>
+    <li>In the <b>Northwise account</b> card at the top, choose <b>Delete account</b>.</li>
     <li>Enter your password and confirm.</li>
   </ol>
 
@@ -34,8 +34,8 @@
   </div>
 
   <h2>By email (if you can't sign in)</h2>
-  <p>Email <a href="mailto:pokemonboy0505@gmail.com?subject=Delete%20my%20LifeOS%20account">pokemonboy0505@gmail.com</a>
-  from the address your account uses, with the subject "Delete my LifeOS account". We'll confirm it's you and
+  <p>Email <a href="mailto:pokemonboy0505@gmail.com?subject=Delete%20my%20Northwise%20account">pokemonboy0505@gmail.com</a>
+  from the address your account uses, with the subject "Delete my Northwise account". We'll confirm it's you and
   delete the account and its synced data within 7 days.</p>
 
   <h2>What's deleted, and what isn't</h2>
@@ -66,7 +66,7 @@
       if (!core || !base) return;
       const email = document.getElementById('del-email').value.trim().toLowerCase();
       const password = document.getElementById('del-pw').value;
-      if (!confirm(`Permanently delete the LifeOS account ${email}? This cannot be undone.`)) return;
+      if (!confirm(`Permanently delete the Northwise account ${email}? This cannot be undone.`)) return;
       const btn = form.querySelector('button');
       btn.disabled = true;
       say('Checking your password… (this takes a few seconds)');
@@ -78,7 +78,7 @@
         token = (await api.login({ email, authKey })).token;
         await api.remove({ authKey });
         form.reset();
-        say('Your LifeOS account and its synced data have been deleted.', 'ok');
+        say('Your Northwise account and its synced data have been deleted.', 'ok');
       } catch (err) {
         say(err.message || 'Something went wrong. Try again, or email us.', 'err');
       } finally {

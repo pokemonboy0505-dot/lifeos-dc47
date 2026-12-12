@@ -1,5 +1,5 @@
 /**
- * LifeOS account sync — crypto and transport (no app state; runs in browsers
+ * Northwise account sync — crypto and transport (no app state; runs in browsers
  * and in Node 20+, so the sync service can be tested without a UI).
  *
  * Keys: PBKDF2-SHA256(password, salt, 310k) → 64 bytes. The first half is the
@@ -127,7 +127,7 @@ export function client(base, getToken = () => '') {
         signal: ctl?.signal,
       });
     } catch (err) {
-      throw new CloudError(0, 'offline', 'Can’t reach the LifeOS sync service — check your internet connection.');
+      throw new CloudError(0, 'offline', 'Can’t reach the Northwise sync service — check your internet connection.');
     } finally {
       if (timer) clearTimeout(timer);
     }
