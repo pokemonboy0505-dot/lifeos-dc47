@@ -1881,6 +1881,24 @@ html.drill-open { overflow: hidden; }
 .arc-opt:disabled { cursor: default; }
 @keyframes arcPop { 40% { transform: scale(1.05); } }
 .arc-q-hint { font-size: 12px; color: #8e96a5; text-align: center; }
+/* Long text is shown whole, never cut with "…" — it just gets smaller (web/js/arcade/kit.js lenClass). */
+.arc-q-text.len-m { font-size: clamp(16px, 4.1vw, 20px); }
+.arc-q-text.len-l { font-size: clamp(15px, 3.7vw, 18px); line-height: 1.35; }
+.arc-q-text.len-xl { font-size: clamp(14px, 3.4vw, 16px); line-height: 1.4; }
+.arc-opts.len-m .arc-opt { font-size: 14px; }
+.arc-opts.len-l .arc-opt { font-size: 13px; line-height: 1.3; padding: 10px; }
+.arc-opts.len-xl .arc-opt { font-size: 12px; line-height: 1.3; padding: 9px; }
+.arc-q-lanes .arc-opts.len-m .arc-opt { font-size: 13px; }
+.arc-q-lanes .arc-opts.len-l .arc-opt { font-size: 12px; padding: 8px 6px; }
+.arc-q-lanes .arc-opts.len-xl .arc-opt { font-size: 11px; line-height: 1.25; padding: 7px 5px; }
+.arc-opts.len-l .arc-letter, .arc-opts.len-xl .arc-letter { width: 22px; height: 22px; font-size: 12px; }
+.arc-delve.has-long .arc-scene { min-height: 24%; }
+.arc-delve.has-long .arc-dock { max-height: 76%; }
+.arc-delve .arc-opts.len-l .arc-opt { font-size: 12.5px; }
+.arc-delve .arc-opts.len-xl .arc-opt { font-size: 11.5px; }
+.arc-learn-a b.len-m { font-size: 16px; }
+.arc-learn-a b.len-l { font-size: 15px; line-height: 1.35; }
+.arc-learn-a b.len-xl { font-size: 14px; line-height: 1.4; font-weight: 600; }
 .arc-clue { padding: 8px 12px; border-radius: 12px; background: rgba(94,200,242,.1); border: 1px dashed rgba(94,200,242,.4); color: #bfeaff; font-size: 14px; line-height: 1.4; }
 .arc-stage { font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 3px 8px; border-radius: 99px; }
 .arc-stage.new { background: rgba(94,200,242,.16); color: #7fd3f5; }
