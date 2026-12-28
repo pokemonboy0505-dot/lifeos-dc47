@@ -1881,6 +1881,24 @@ html.drill-open { overflow: hidden; }
 .arc-opt:disabled { cursor: default; }
 @keyframes arcPop { 40% { transform: scale(1.05); } }
 .arc-q-hint { font-size: 12px; color: #8e96a5; text-align: center; }
+.arc-clue { padding: 8px 12px; border-radius: 12px; background: rgba(94,200,242,.1); border: 1px dashed rgba(94,200,242,.4); color: #bfeaff; font-size: 14px; line-height: 1.4; }
+.arc-stage { font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 3px 8px; border-radius: 99px; }
+.arc-stage.new { background: rgba(94,200,242,.16); color: #7fd3f5; }
+.arc-stage.learning { background: rgba(94,200,242,.1); color: #9fd8ee; }
+.arc-stage.strong { background: rgba(255,155,90,.18); color: #ff9b5a; }
+.arc-teach { border-color: rgba(94,200,242,.45); box-shadow: 0 -10px 50px -20px #000, 0 0 0 1px rgba(94,200,242,.15) inset; }
+.arc-teach .arc-learn-h { color: #9fe3ff; }
+.arc-learn-a.teach { background: rgba(94,200,242,.1); border-color: rgba(94,200,242,.35); }
+.arc-learn-a.teach span { color: #7fd3f5; }
+.arc-banner-t.blue { color: #9fe3ff; text-shadow: 0 4px 24px rgba(0,0,0,.6), 0 0 40px rgba(94,200,242,.55); }
+.arc-teaching { display: grid; gap: 8px; padding: 14px 16px; border-radius: var(--r-lg); background: var(--surface); border: 1px solid var(--line); }
+.arc-teaching-t { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 14px; }
+.arc-teaching-t b { font-weight: 700; }
+.arc-stagebar { display: flex; height: 9px; border-radius: 99px; overflow: hidden; background: var(--surface-3); }
+.arc-stagebar i { display: block; height: 100%; transition: width .8s var(--out); }
+.arc-stagebar .s-new { background: #5ec8f2; } .arc-stagebar .s-learning { background: #a7dcef; } .arc-stagebar .s-known { background: var(--good); } .arc-stagebar .s-strong { background: #ff9b5a; }
+.arc-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--muted); }
+.arc-legend span::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; background: var(--c); }
 @media (pointer: coarse) { .arc-q-hint { display: none; } }
 .arc-learn-h { display: flex; align-items: center; gap: 8px; font-size: 17px; }
 .arc-learn-h svg { width: 20px; height: 20px; color: #ff9b5a; }
