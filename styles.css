@@ -1955,6 +1955,21 @@ html.drill-open { overflow: hidden; }
 .arc-read-tome .arc-sheet { background: linear-gradient(180deg, #f3e6c8, #e6d3a8); color: #2a1d0e; border-color: #b08a4a; font-family: var(--display); }
 .arc-read-tome .arc-sheet-meta { color: #8a5a20; font-family: var(--font); }
 .arc-read-foot { display: flex; align-items: center; gap: 10px; justify-content: space-between; flex-wrap: wrap; }
+.arc-listen-round { font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #ffd447; }
+.arc-listen-box { display: grid; justify-items: center; gap: 12px; padding: 28px 18px; border-radius: 14px; text-align: center; background: rgba(8,20,40,.55); border: 1px solid rgba(94,200,242,.25); color: #e8f2ff; }
+.arc-read-tome .arc-listen-box { background: linear-gradient(180deg, #f3e6c8, #e6d3a8); color: #2a1d0e; border-color: #b08a4a; }
+.arc-listen-box b { font-size: 20px; min-height: 1.4em; }
+.arc-listen-box p { margin: 0; max-width: 46ch; opacity: .8; }
+.arc-listen-wave { display: flex; align-items: center; gap: 6px; height: 56px; }
+.arc-listen-wave i { width: 8px; height: 14px; border-radius: 4px; background: #5ec8f2; transition: height .2s; }
+.arc-read-tome .arc-listen-wave i { background: #8a5a20; }
+.arc-listen-wave.is-on i { animation: arcWave 1s ease-in-out infinite; }
+.arc-listen-wave.is-on i:nth-child(2) { animation-delay: -.8s; } .arc-listen-wave.is-on i:nth-child(3) { animation-delay: -.6s; }
+.arc-listen-wave.is-on i:nth-child(4) { animation-delay: -.4s; } .arc-listen-wave.is-on i:nth-child(5) { animation-delay: -.2s; }
+@keyframes arcWave { 0%, 100% { height: 14px; } 50% { height: 52px; } }
+@media (prefers-reduced-motion: reduce) { .arc-listen-wave.is-on i { animation: none; height: 32px; } }
+.arc-listen-bar { width: min(420px, 100%); height: 8px; border-radius: 4px; background: rgba(255,255,255,.14); overflow: hidden; }
+.arc-listen-bar i { display: block; height: 100%; width: 0; background: #ffd447; transition: width .4s; }
 .arc-blackout { position: fixed; inset: 0; background: #000; animation: arcBlack .9s ease-in forwards; z-index: 8; }
 @keyframes arcBlack { 0% { opacity: 0; } 15% { opacity: 1; } 30% { opacity: .3; } 45% { opacity: 1; } 100% { opacity: 1; } }
 .arc-write h3 { margin: 0; font-family: var(--display); font-size: 22px; color: #fff; }
@@ -2123,3 +2138,4 @@ html.drill-open { overflow: hidden; }
 .gg-card .xs > svg, .gg-card p > svg, .gg-strip .meta svg { width: 13px; height: 13px; vertical-align: -2px; flex: none; display: inline-block; }
 .gg-stats .stat { align-content: start; }
 .gg-sessions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; font-size: 12px; }
+.gg-missed { color: var(--warn, #b7791f); line-height: 1.45; }
