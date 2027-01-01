@@ -2156,4 +2156,36 @@ html.drill-open { overflow: hidden; }
 .gg-card .xs > svg, .gg-card p > svg, .gg-strip .meta svg { width: 13px; height: 13px; vertical-align: -2px; flex: none; display: inline-block; }
 .gg-stats .stat { align-content: start; }
 .gg-sessions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; font-size: 12px; }
+.gg-missed svg { width: 13px; height: 13px; vertical-align: -2px; }
 .gg-missed { color: var(--warn, #b7791f); line-height: 1.45; }
+
+/* ------------------------------ study style (3.8) ------------------------------ */
+.sty, .sty-controls, .sty-controls section { display: grid; gap: 14px; min-width: 0; }
+.sty-controls { gap: 26px; }
+.sty-controls h3 { font-size: 17px; margin: 0; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.sty-presets { display: grid; gap: 8px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sty-preset { display: grid; gap: 3px; align-content: start; text-align: left; padding: 11px 12px; border-radius: var(--r-sm); border: 1px solid var(--line-strong); background: var(--bg-elev); color: var(--text-soft); font: inherit; cursor: pointer; }
+.sty-preset b { font-size: 14px; color: var(--text); }
+.sty-preset span { font-size: 12px; line-height: 1.4; }
+.sty-preset[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent-line); }
+.sty-preset[aria-pressed="true"] b { color: var(--accent); }
+.sty-preview { min-height: 158px; padding: 12px 14px; border-radius: var(--r-sm); border: 1px solid var(--line); background: var(--surface-2); }
+.sty-seg .seg-btn { flex: 1 1 auto; white-space: nowrap; }
+.sty-days .seg-btn { min-width: 38px; padding-left: 4px; padding-right: 4px; }
+.sty-range { display: flex; align-items: center; gap: 8px; }
+.sty-range input { min-width: 0; flex: 1; max-width: 150px; }
+.sty-chart { display: flex; align-items: stretch; gap: 4px; }
+.sty-day { flex: 1 1 0; min-width: 0; display: grid; gap: 4px; padding: 4px 1px; border: 0; border-radius: 8px; background: none; color: var(--muted); font: inherit; font-size: 11px; cursor: pointer; }
+.sty-day[aria-pressed="true"] { background: var(--surface-3); color: var(--text); font-weight: 600; }
+.sty-bar { display: flex; align-items: flex-end; justify-content: center; height: 64px; border-bottom: 1px solid var(--line-strong); }
+.sty-bar i { width: min(20px, 72%); border-radius: 4px 4px 0 0; background: var(--act, var(--accent)); transition: height .3s var(--ease); }
+.sty-day.test .sty-dow { color: var(--accent); font-weight: 700; }
+.sty-detail { margin-top: 10px; min-height: 44px; }
+.sty-sessions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.sty-open .list-item { gap: 10px; }
+.sty-open .chip { flex: none; }
+.fin-reset { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); margin: -4px 0 4px 20px; flex-wrap: wrap; }
+.fin-reset select { width: auto; padding: 5px 28px 5px 9px; font-size: 12.5px; }
+@media (max-width: 560px) { .sty-presets { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.sty-total { display: flex; align-items: baseline; gap: 8px; margin-bottom: 8px; }
+.sty-total b { font-family: var(--font-display, inherit); font-size: 26px; letter-spacing: -.02em; }
